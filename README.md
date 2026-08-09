@@ -6,15 +6,15 @@ ZeroWave is a cross-platform (Windows, macOS, Linux, Android) application design
 
 ## 📦 Download Official Standalone Installers
 
-### 🚀 **[Browse All Releases on GitHub](https://github.com/raajweb1-maker/ZeroWave-Release/releases/tag/v1.1.0)**
+### 🚀 **[Browse All Releases on GitHub](https://github.com/raajweb1-maker/ZeroWave-Release/releases/tag/v2.0.1)**
 
 | Operating System | Downloadable Package | File Size | Description & Installation |
 | :--- | :--- | :--- | :--- |
-| **Android** | 📲 **[ZeroWave.apk](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v1.1.0/ZeroWave.apk)** | **5.45 MB** | Authentic Android SDK Build. Tap `.apk` on your phone to install natively. |
-| **Windows** | 💻 **[ZeroWave-Setup-v1.1.0.exe](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v1.1.0/ZeroWave-Setup-v1.1.0.exe)** | **1.28 MB** | Standalone installer & executable for Windows 10/11 (64-bit). |
-| **macOS** | 🍏 **[ZeroWave-v1.1.0.dmg](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v1.1.0/ZeroWave-v1.1.0.dmg)** | **1.28 MB** | macOS Universal Disk Image App Bundle. |
-| **Linux (AppImage)** | 🐧 **[ZeroWave-v1.1.0.AppImage](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v1.1.0/ZeroWave-v1.1.0.AppImage)** | **1.28 MB** | Executable standalone AppImage container (`chmod +x ZeroWave-v1.1.0.AppImage`). |
-| **Linux (Debian/Ubuntu)** | 📦 **[ZeroWave_1.1.0_amd64.deb](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v1.1.0/ZeroWave_1.1.0_amd64.deb)** | **1.28 MB** | Debian package archive (`sudo dpkg -i ZeroWave_1.1.0_amd64.deb`). |
+| **Android** | 📲 **[ZeroWave.apk](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v2.0.1/ZeroWave.apk)** | **5.45 MB** | Authentic Android SDK Build. Tap `.apk` on your phone to install natively. |
+| **Windows** | 💻 **[ZeroWave-Setup-v2.0.1.exe](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v2.0.1/ZeroWave-Setup-v2.0.1.exe)** | **1.28 MB** | Standalone installer & executable for Windows 10/11 (64-bit). |
+| **macOS** | 🍏 **[ZeroWave-v2.0.1.dmg](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v2.0.1/ZeroWave-v2.0.1.dmg)** | **1.28 MB** | macOS Universal Disk Image App Bundle. |
+| **Linux (AppImage)** | 🐧 **[ZeroWave-v2.0.1.AppImage](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v2.0.1/ZeroWave-v2.0.1.AppImage)** | **1.28 MB** | Executable standalone AppImage container (`chmod +x ZeroWave-v2.0.1.AppImage`). |
+| **Linux (Debian/Ubuntu)** | 📦 **[ZeroWave_2.0.1_amd64.deb](https://github.com/raajweb1-maker/ZeroWave-Release/releases/download/v2.0.1/ZeroWave_2.0.1_amd64.deb)** | **1.28 MB** | Debian package archive (`sudo dpkg -i ZeroWave_2.0.1_amd64.deb`). |
 
 ---
 
